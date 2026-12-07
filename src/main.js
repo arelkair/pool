@@ -1,3 +1,4 @@
+import 'pixi.js/unsafe-eval';
 import { Application, Container, Graphics, Text } from 'pixi.js';
 import { CANVAS_W, CANVAS_H, CUSHION, MAX_DRAG, MIN_DRAG, POWER_CURVE, BALL_R } from './config.js';
 import { rack, step, allStopped, shoot, placeCue } from './physics.js';
